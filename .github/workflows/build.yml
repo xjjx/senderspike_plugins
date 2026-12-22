@@ -41,9 +41,6 @@ jobs:
           libfreetype6-dev \
           libfontconfig1-dev
 
-    - name: Get VST 2.4 SDK
-      run: git clone https://github.com/R-Tur/VST_SDK_2.4.git
-
     - name: Build Plugins
       run: |
         cmake -B build -S . -DCMAKE_BUILD_TYPE=Release
@@ -52,7 +49,6 @@ jobs:
     - name: Prepare Artifacts
       run: |
         mkdir -p release
-        mv build/VST/*.so release/
         mv build/VST3/*.vst3 release/
         mv build/LV2/*.lv2 release/
         mv build/CLAP/*.clap release/
@@ -72,9 +68,6 @@ jobs:
         with:
           submodules: recursive
   
-      - name: Get VST 2.4 SDK
-        run: git clone https://github.com/R-Tur/VST_SDK_2.4.git
-  
       - name: Configure Build (Release)
         run: |
           cmake -B build -S . -A x64
@@ -88,9 +81,6 @@ jobs:
         run: |
           New-Item -ItemType Directory -Force release | Out-Null
           
-          Get-ChildItem build\VST -Filter *.dll -Recurse |
-            Move-Item -Destination release\
-            
           Get-ChildItem build\VST3 -Filter *.vst3 -Recurse |
             Move-Item -Destination release\
 

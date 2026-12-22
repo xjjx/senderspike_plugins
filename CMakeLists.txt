@@ -20,11 +20,6 @@ set(JUCE_VST3SDK_PATH "${CMAKE_SOURCE_DIR}/vst3sdk")  # path to your VST3 SDK
 add_compile_definitions(JUCE_DISPLAY_SPLASH_SCREEN=0)
 add_subdirectory(juce)
 
-# Point JUCE to the VST2 SDK
-#set(JUCE_VST2_PATH "${CMAKE_SOURCE_DIR}/VST_SDK_2.4")
-juce_set_vst2_sdk_path("${CMAKE_SOURCE_DIR}/VST_SDK_2.4")
-#set(JUCE_VST2SDK_PATH "" CACHE PATH "Disable VST2")
-
 # ----------------------
 # CLAP
 # ----------------------
