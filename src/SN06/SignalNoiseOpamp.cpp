@@ -130,7 +130,7 @@ void SignalNoiseOpamp::processImpl(juce::AudioBuffer<Sample>& buffer)
 		{
 			(*outR++) = static_cast<Sample>(R);
 			meterIn  = std::max(meterIn, (float)(std::abs(iL) + std::abs(iR)) * 0.5f);
-			meterOut = std::max(meterOut, (float)(std::abs(L) + std::abs(L)) * 0.5f);
+			meterOut = std::max(meterOut, (float)(std::abs(L) + std::abs(R)) * 0.5f);
 		}
 	}
 
