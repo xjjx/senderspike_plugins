@@ -117,7 +117,7 @@ void SignalNoiseLimiter::setupClipper()
 	float relsn = getParamValue(SNE_RELS);
 	float rels = gParams[SNE_RELS].normToCubic(relsn);
 
-	if(getParamChoice(SNE_MODE) == 1) // 0 - Clipper
+	if(getParamChoice(SNE_MODE) == 1) // 1 - Clipper
 		rels *= 0.1f;
 
 	_atk = exp(-1000.0 / (.001 * sampleRate));
