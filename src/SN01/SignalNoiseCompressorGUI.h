@@ -4,8 +4,8 @@
 //
 //	purpose:	SN01 compressor GUI
 //
-//  authors:	2019 - 2021 Oto Sp·l
-//				2026 -      Pawel ,Xj' Piatek (JUCE port)
+//  authors:	2019 - 2021 Oto Sp√°l
+//				2026 Pawel ,Xj' Piatek
 //
 //------------------------------------------------------------------------------------
 

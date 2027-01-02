@@ -4,10 +4,10 @@
 //
 //	purpose:	SN03 tape recorder emulator GUI
 //
-//  authors:	2019 - 2026 Oto Sp·l
+//  authors:	2019 - 2026 Oto Sp√°l
+//				2026 - 2027 Pawel ,Xj' Piatek
 //
 //------------------------------------------------------------------------------------
-
 
 #include <stdio.h>
 #include <juce_audio_processors/juce_audio_processors.h>

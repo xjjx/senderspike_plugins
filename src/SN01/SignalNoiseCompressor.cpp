@@ -4,10 +4,10 @@
 //
 //	purpose:	SN01 compressor effect
 //
-//  authors:	2019 - 2021 Oto Sp�l
+//  authors:	2019 - 2026 Oto Spál
+//				2026 - 2027 Paweł ,Xj' Piątek
 //
 //------------------------------------------------------------------------------------
-
 
 #include <math.h>
 #include "SignalNoiseCompressor.h"

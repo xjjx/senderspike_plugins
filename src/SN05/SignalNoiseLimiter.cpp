@@ -4,10 +4,10 @@
 //
 //	purpose:	SN05 limiter effect
 //
-//  authors:	2019 - 2021 Oto Sp�l
+//  authors:	2019 - 2021 Oto Spál
+//				2026 - 2027 Paweł ,Xj' Piątek
 //
 //------------------------------------------------------------------------------------
-
 
 #include <math.h>
 #include "SignalNoiseLimiter.h"

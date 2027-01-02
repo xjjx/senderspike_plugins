@@ -5,7 +5,8 @@
 //	purpose:	SignalNoiseOpamp op-amp effect
 //				- TODO: switch to invert/keep phase of feedback
 //
-//	authors:	2020 Oto Sp�l
+//	authors:	2020 - 2026 Oto Spál
+//				2026 - 2027 Paweł ,Xj' Piątek
 //
 //------------------------------------------------------------------------------------
 

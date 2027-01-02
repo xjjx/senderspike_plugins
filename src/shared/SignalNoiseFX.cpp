@@ -4,7 +4,8 @@
 //
 //	purpose:	Signal Noise VST 2.4 plugin interface
 //
-//  authors:	2019 - 2025 Oto Sp�l
+//  authors:	2019 - 2026 Oto Spál
+//				2026 - 2027 Paweł ,Xj' Piątek
 //
 //------------------------------------------------------------------------------------
 

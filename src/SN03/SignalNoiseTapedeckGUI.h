@@ -4,8 +4,8 @@
 //
 //	purpose:	SN03 tape recorder emulator GUI
 //
-//  authors:	2019 - 2021 Oto Sp�l
-//				2026 -      Pawel ,Xj' Piatek (JUCE port)
+//  authors:	2019 - 2021 Oto Spál
+//				2026 - 2027 Paweł ,Xj' Piątek
 //
 //------------------------------------------------------------------------------------
 

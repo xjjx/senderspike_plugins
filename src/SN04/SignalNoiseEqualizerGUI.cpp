@@ -4,13 +4,11 @@
 //
 //	purpose:	SN04 Channel EQ GUI
 //
-//  authors:	2019 - 2026 Oto Sp�l
+//  authors:	2019 - 2026 Oto Spál
+//				2026 - 2027 Paweł ,Xj' Piątek
 //
 //------------------------------------------------------------------------------------
 
-
-#include <stdio.h>
-#include <math.h>
 #include <stdio.h>
 #include <math.h>
 #include <juce_audio_processors/juce_audio_processors.h>

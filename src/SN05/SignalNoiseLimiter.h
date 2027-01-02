@@ -4,9 +4,9 @@
 //
 //	purpose:	SN05 limiter effect
 //
-//  authors:	2019 - 2021 Oto Sp�l
+//  authors:	2019 - 2026 Oto Spál
+//				2026 - 2027 Paweł ,Xj' Piątek
 //				uses c++ adaptation of original code by (c) 2011 M. Holters
-//				2026 -      Pawel ,Xj' Piatek (JUCE port)
 //
 //------------------------------------------------------------------------------------
 

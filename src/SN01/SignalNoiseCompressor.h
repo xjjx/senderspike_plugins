@@ -4,12 +4,12 @@
 //
 //	purpose:	SN01 compressor effect
 //
-//  authors:	2019 - 2026 Oto Sp�l
+//  authors:	2019 - 2026 Oto Spál
+//				2026 - 2027 Paweł ,Xj' Piątek
 //				based on (c) 2012 D. Giannoulis, M. Massberg, and Joshua D. Reiss
-//				'Digital Dynamic Range Compressor Design�A Tutorial and Analysis'
+//				'Digital Dynamic Range Compressor DesignA Tutorial and Analysis'
 //				original paper @ https://www.eecs.qmul.ac.uk/~josh/documents/2012/
 //				GiannoulisMassbergReiss-dynamicrangecompression-JAES2012.pdf
-//				2026 -      Pawel ,Xj' Piatek (JUCE port)
 //
 //------------------------------------------------------------------------------------
 

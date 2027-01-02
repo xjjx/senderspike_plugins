@@ -4,10 +4,10 @@
 //
 //	purpose:	SN05 limiter GUI
 //
-//  authors:	2019 - 2026 Oto Sp�l
+//  authors:	2019 - 2026 Oto Spál
+//				2026 - 2027 Paweł ,Xj' Piątek
 //
 //------------------------------------------------------------------------------------
-
 
 #include <stdio.h>
 #include <math.h>
