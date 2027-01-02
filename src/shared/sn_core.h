@@ -9,12 +9,10 @@
 //
 //------------------------------------------------------------------------------------
 
-
-#ifndef _SN_CORE_H
-#define _SN_CORE_H
+#pragma once
 
 #include <cstdint>
-#include <juce_audio_processors/juce_audio_processors.h>
+#include <juce_core/juce_core.h>
 
 //------------------------------------------------------------------------------------
 // consts
@@ -211,8 +209,3 @@ public:
 	float pink();					// get pink noise number [-0.5..0.5]
 	float brown();					// get brown noise number [-0.5..0.5]
 };
-
-//------------------------------------------------------------------------------------
-
-
-#endif // _SN_CORE_H
