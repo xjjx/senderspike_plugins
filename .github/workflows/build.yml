@@ -19,13 +19,6 @@ jobs:
       with:
         submodules: recursive
 
-    - name: Cache apt packages
-      uses: actions/cache@v6
-      with:
-        path: /var/cache/apt/archives
-        key: apt-${{ runner.os }}-${{ hashFiles('.github/workflows/*.yml') }}
-        restore-keys: apt-${{ runner.os }}-
-
     - name: Install Dependencies
       run: |
         sudo apt-get update
