@@ -67,7 +67,17 @@ public:
 		  mParams(params),
 		  mNumParams(numParams),
 		  parameters(*this, nullptr, "PARAMS", std::move(layout))
-	{}
+	{
+		mRaw.reserve (static_cast<size_t> (numParams));
+		mObj.reserve (static_cast<size_t> (numParams));
+
+		for (int i = 0; i < numParams; ++i)
+		{
+			mRaw.push_back (parameters.getRawParameterValue (params[i].id));
+			mObj.push_back (parameters.getParameter (params[i].id));
+			jassert (mRaw.back() != nullptr && mObj.back() != nullptr);
+		}
+	}
 
 	~SignalNoiseFX() override = default;
 
@@ -104,23 +114,20 @@ public:
 		return -1;
 	}
 
-	inline float getParamValue (int idx) const noexcept
-	{
-		auto ptr = parameters.getRawParameterValue(mParams[idx].id);
-		return ptr->load();
-	}
+    inline float getParamValue (int idx) const noexcept
+    {
+        return mRaw[(size_t) idx]->load (std::memory_order_relaxed);
+    }
 
-	inline float getParamNorm (int idx) const noexcept
-	{
-		auto* p = parameters.getParameter(mParams[idx].id);
-		return p->getValue();
-	}
+    inline float getParamNorm (int idx) const noexcept
+    {
+        return mObj[(size_t) idx]->getValue();
+    }
 
-	inline int getParamChoice(int idx)
-	{
-		auto ptr = parameters.getRawParameterValue(mParams[idx].id);
-		return static_cast<int>(ptr->load());
-	}
+    inline int getParamChoice (int idx) const noexcept
+    {
+        return static_cast<int> (getParamValue (idx));
+    }
 
 protected:
     const ParamDesc* mParams;
@@ -130,4 +137,8 @@ protected:
 
 	juce::AudioProcessorValueTreeState::ParameterLayout
 	createLayout(const ParamDesc* paramArray, int numParams);
+
+private:
+    std::vector<std::atomic<float>*>         mRaw;   // plain (denormalised) values
+    std::vector<juce::RangedAudioParameter*> mObj;   // for normalised values
 };
