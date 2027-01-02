@@ -47,9 +47,6 @@ void SignalNoiseCompressor::prepareToPlay(double newSampleRate, int /*samplesPer
 
 	setupEnvelope();
 	setupSidechain();
-#ifdef SN01G
-	((SignalNoiseCompressorGUI*)editor)->setupMeter(fs);
-#endif
 }
 
 //------------------------------------------------------------------------------------

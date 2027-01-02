@@ -13,11 +13,6 @@
 #include "SignalNoiseLimiter.h"
 #include "SignalNoiseLimiterGUI.h"
 
-#ifdef SN05G
-#include <sn_05g.h>
-#endif
-
-
 //------------------------------------------------------------------------------------
 // class SignalNoiseLimiter
 //------------------------------------------------------------------------------------
